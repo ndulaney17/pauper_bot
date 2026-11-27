@@ -1,72 +1,72 @@
 [
  {
-  "id": "13",
-  "name": "James \"Hippo\" Hieronimus \ud83e\udd9b",
-  "rank": 1,
-  "points": 95,
-  "bonus": 8,
-  "wins": 29,
-  "losses": 7,
-  "draws": 0,
-  "weeks": 12,
-  "matches": 36
- },
- {
   "id": "199",
   "name": "Nathan Potratz",
-  "rank": 2,
-  "points": 91,
+  "rank": 1,
+  "points": 100,
   "bonus": 6,
-  "wins": 28,
+  "wins": 31,
   "losses": 7,
   "draws": 1,
-  "weeks": 12,
-  "matches": 36
+  "weeks": 13,
+  "matches": 39
+ },
+ {
+  "id": "13",
+  "name": "James \"Hippo\" Hieronimus \ud83e\udd9b",
+  "rank": 2,
+  "points": 98,
+  "bonus": 8,
+  "wins": 30,
+  "losses": 9,
+  "draws": 0,
+  "weeks": 13,
+  "matches": 39
  },
  {
   "id": "197",
   "name": "Parker Daniels",
   "rank": 3,
-  "points": 89,
+  "points": 95,
   "bonus": 5,
-  "wins": 27,
-  "losses": 6,
+  "wins": 29,
+  "losses": 7,
   "draws": 3,
-  "weeks": 12,
-  "matches": 36
+  "weeks": 13,
+  "matches": 39
  },
  {
   "id": "497",
   "name": "Mark DeMonbreun",
   "rank": 4,
-  "points": 82,
+  "points": 91,
   "bonus": 9,
-  "wins": 24,
+  "wins": 27,
   "losses": 11,
   "draws": 1,
-  "weeks": 12,
-  "matches": 36
+  "weeks": 13,
+  "matches": 39
  },
  {
   "id": "95",
   "name": "Jonathan Comstock",
   "rank": 5,
-  "points": 82,
+  "points": 88,
   "bonus": 3,
-  "wins": 26,
-  "losses": 9,
+  "wins": 28,
+  "losses": 10,
   "draws": 1,
-  "weeks": 12,
-  "matches": 36
+  "weeks": 13,
+  "matches": 39
  },
  {
   "id": "14",
   "name": "Milam Durham",
   "rank": 6,
-  "points": 81,
+  "points": 87,
   "bonus": 6,
-  "wins": 24,
-  "losses": 9,
+  "wins": 26,
+  "losses": 7,
   "draws": 3,
   "weeks": 12,
   "matches": 36
@@ -75,20 +75,20 @@
   "id": "131",
   "name": "Karl Schroeder",
   "rank": 7,
-  "points": 80,
+  "points": 86,
   "bonus": 2,
-  "wins": 25,
-  "losses": 8,
+  "wins": 27,
+  "losses": 9,
   "draws": 3,
-  "weeks": 12,
-  "matches": 36
+  "weeks": 13,
+  "matches": 39
  },
  {
   "id": "458",
   "name": "Tristan Evans",
   "rank": 8,
-  "points": 79,
-  "bonus": 6,
+  "points": 81,
+  "bonus": 8,
   "wins": 24,
   "losses": 11,
   "draws": 1,
@@ -99,18 +99,42 @@
   "id": "98",
   "name": "Aiden Taylor",
   "rank": 9,
-  "points": 72,
+  "points": 76,
   "bonus": 2,
-  "wins": 23,
-  "losses": 12,
-  "draws": 1,
-  "weeks": 12,
-  "matches": 36
+  "wins": 24,
+  "losses": 13,
+  "draws": 2,
+  "weeks": 13,
+  "matches": 39
+ },
+ {
+  "id": "19",
+  "name": "Dustin Sendejas",
+  "rank": 10,
+  "points": 68,
+  "bonus": 2,
+  "wins": 22,
+  "losses": 11,
+  "draws": 0,
+  "weeks": 11,
+  "matches": 33
+ },
+ {
+  "id": "220",
+  "name": "Joey Cooper",
+  "rank": 11,
+  "points": 67,
+  "bonus": 4,
+  "wins": 21,
+  "losses": 9,
+  "draws": 0,
+  "weeks": 10,
+  "matches": 30
  },
  {
   "id": "34",
   "name": "Jack Mullins",
-  "rank": 10,
+  "rank": 12,
   "points": 66,
   "bonus": 5,
   "wins": 19,
@@ -122,7 +146,7 @@
  {
   "id": "254",
   "name": "Erik Howley",
-  "rank": 11,
+  "rank": 13,
   "points": 66,
   "bonus": 2,
   "wins": 21,
@@ -132,81 +156,69 @@
   "matches": 30
  },
  {
-  "id": "19",
-  "name": "Dustin Sendejas",
-  "rank": 12,
-  "points": 65,
-  "bonus": 2,
-  "wins": 21,
-  "losses": 9,
-  "draws": 0,
-  "weeks": 10,
-  "matches": 30
- },
- {
-  "id": "220",
-  "name": "Joey Cooper",
-  "rank": 13,
-  "points": 60,
-  "bonus": 3,
-  "wins": 19,
-  "losses": 8,
-  "draws": 0,
-  "weeks": 9,
-  "matches": 27
- },
- {
   "id": "15",
   "name": "Carson Bispels",
   "rank": 14,
-  "points": 58,
+  "points": 64,
   "bonus": 0,
-  "wins": 19,
-  "losses": 13,
+  "wins": 21,
+  "losses": 14,
   "draws": 1,
-  "weeks": 11,
-  "matches": 33
+  "weeks": 12,
+  "matches": 36
  },
  {
   "id": "94",
   "name": "Samuel Graebner",
   "rank": 15,
-  "points": 57,
+  "points": 64,
   "bonus": 0,
-  "wins": 19,
+  "wins": 21,
   "losses": 11,
+  "draws": 1,
+  "weeks": 11,
+  "matches": 33
+ },
+ {
+  "id": "130",
+  "name": "Michael Modena",
+  "rank": 16,
+  "points": 61,
+  "bonus": 2,
+  "wins": 19,
+  "losses": 18,
+  "draws": 2,
+  "weeks": 13,
+  "matches": 39
+ },
+ {
+  "id": "12",
+  "name": "Sean Galloway",
+  "rank": 17,
+  "points": 57,
+  "bonus": 3,
+  "wins": 18,
+  "losses": 12,
   "draws": 0,
   "weeks": 10,
   "matches": 30
  },
  {
-  "id": "12",
-  "name": "Sean Galloway",
-  "rank": 16,
-  "points": 54,
-  "bonus": 3,
-  "wins": 17,
-  "losses": 10,
-  "draws": 0,
+  "id": "16",
+  "name": "Harrison Keele",
+  "rank": 18,
+  "points": 46,
+  "bonus": 0,
+  "wins": 15,
+  "losses": 11,
+  "draws": 1,
   "weeks": 9,
   "matches": 27
  },
  {
-  "id": "130",
-  "name": "Michael Modena",
-  "rank": 17,
-  "points": 52,
-  "bonus": 2,
-  "wins": 16,
-  "losses": 18,
-  "draws": 2,
-  "weeks": 12,
-  "matches": 36
- },
- {
   "id": "35",
   "name": "Tyler Chapman",
-  "rank": 18,
+  "rank": 19,
   "points": 45,
   "bonus": 5,
   "wins": 13,
@@ -216,9 +228,21 @@
   "matches": 24
  },
  {
+  "id": "219",
+  "name": "Kevin  Riemenschneider",
+  "rank": 20,
+  "points": 42,
+  "bonus": 0,
+  "wins": 14,
+  "losses": 20,
+  "draws": 0,
+  "weeks": 12,
+  "matches": 34
+ },
+ {
   "id": "20",
   "name": "Jonathan Burr",
-  "rank": 19,
+  "rank": 21,
   "points": 42,
   "bonus": 1,
   "wins": 13,
@@ -230,38 +254,14 @@
  {
   "id": "217",
   "name": "Braiden King",
-  "rank": 20,
-  "points": 40,
+  "rank": 22,
+  "points": 41,
   "bonus": 1,
   "wins": 12,
-  "losses": 12,
-  "draws": 3,
-  "weeks": 9,
-  "matches": 27
- },
- {
-  "id": "16",
-  "name": "Harrison Keele",
-  "rank": 21,
-  "points": 40,
-  "bonus": 0,
-  "wins": 13,
-  "losses": 10,
-  "draws": 1,
-  "weeks": 8,
-  "matches": 24
- },
- {
-  "id": "219",
-  "name": "Kevin  Riemenschneider",
-  "rank": 22,
-  "points": 39,
-  "bonus": 0,
-  "wins": 13,
-  "losses": 18,
-  "draws": 0,
-  "weeks": 11,
-  "matches": 31
+  "losses": 14,
+  "draws": 4,
+  "weeks": 10,
+  "matches": 30
  },
  {
   "id": "18",
@@ -300,9 +300,21 @@
   "matches": 18
  },
  {
+  "id": "221",
+  "name": "Aiden Towery",
+  "rank": 26,
+  "points": 28,
+  "bonus": 1,
+  "wins": 9,
+  "losses": 18,
+  "draws": 0,
+  "weeks": 9,
+  "matches": 27
+ },
+ {
   "id": "316",
   "name": "derrick smith",
-  "rank": 26,
+  "rank": 27,
   "points": 25,
   "bonus": 0,
   "wins": 8,
@@ -310,18 +322,6 @@
   "draws": 1,
   "weeks": 13,
   "matches": 39
- },
- {
-  "id": "221",
-  "name": "Aiden Towery",
-  "rank": 27,
-  "points": 25,
-  "bonus": 1,
-  "wins": 8,
-  "losses": 16,
-  "draws": 0,
-  "weeks": 8,
-  "matches": 24
  },
  {
   "id": "277",
@@ -372,9 +372,33 @@
   "matches": 10
  },
  {
+  "id": "656",
+  "name": "Eli Barlar",
+  "rank": 32,
+  "points": 20,
+  "bonus": 0,
+  "wins": 6,
+  "losses": 7,
+  "draws": 2,
+  "weeks": 5,
+  "matches": 15
+ },
+ {
   "id": "96",
   "name": "Ethan Hanks",
-  "rank": 32,
+  "rank": 33,
+  "points": 18,
+  "bonus": 0,
+  "wins": 6,
+  "losses": 9,
+  "draws": 0,
+  "weeks": 5,
+  "matches": 15
+ },
+ {
+  "id": "1908",
+  "name": "Jake Swisher",
+  "rank": 34,
   "points": 18,
   "bonus": 0,
   "wins": 6,
@@ -386,7 +410,7 @@
  {
   "id": "460",
   "name": "Weston Economos",
-  "rank": 33,
+  "rank": 35,
   "points": 18,
   "bonus": 0,
   "wins": 6,
@@ -396,21 +420,9 @@
   "matches": 12
  },
  {
-  "id": "1908",
-  "name": "Jake Swisher",
-  "rank": 34,
-  "points": 15,
-  "bonus": 0,
-  "wins": 5,
-  "losses": 7,
-  "draws": 0,
-  "weeks": 4,
-  "matches": 12
- },
- {
   "id": "436",
   "name": "James  Doyle",
-  "rank": 35,
+  "rank": 36,
   "points": 15,
   "bonus": 0,
   "wins": 5,
@@ -422,7 +434,7 @@
  {
   "id": "980",
   "name": "Tyler Wilson",
-  "rank": 36,
+  "rank": 37,
   "points": 15,
   "bonus": 0,
   "wins": 5,
@@ -430,18 +442,6 @@
   "draws": 0,
   "weeks": 3,
   "matches": 9
- },
- {
-  "id": "656",
-  "name": "Eli Barlar",
-  "rank": 37,
-  "points": 14,
-  "bonus": 0,
-  "wins": 4,
-  "losses": 6,
-  "draws": 2,
-  "weeks": 4,
-  "matches": 12
  },
  {
   "id": "21",
@@ -504,9 +504,21 @@
   "matches": 6
  },
  {
+  "id": "422",
+  "name": "Matthew Sentilles",
+  "rank": 43,
+  "points": 12,
+  "bonus": 0,
+  "wins": 4,
+  "losses": 2,
+  "draws": 0,
+  "weeks": 2,
+  "matches": 6
+ },
+ {
   "id": "17",
   "name": "Thomas Turner",
-  "rank": 43,
+  "rank": 44,
   "points": 10,
   "bonus": 0,
   "wins": 3,
@@ -518,7 +530,7 @@
  {
   "id": "93",
   "name": "Rocky Barnhart",
-  "rank": 44,
+  "rank": 45,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -530,7 +542,7 @@
  {
   "id": "830",
   "name": "Blayde Lee",
-  "rank": 45,
+  "rank": 46,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -542,7 +554,7 @@
  {
   "id": "30",
   "name": "Thomas Bitter \ud83d\udeab",
-  "rank": 46,
+  "rank": 47,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -554,7 +566,7 @@
  {
   "id": "266",
   "name": "Robert  White",
-  "rank": 47,
+  "rank": 48,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -566,7 +578,7 @@
  {
   "id": "321",
   "name": "David McFarland",
-  "rank": 48,
+  "rank": 49,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -578,7 +590,7 @@
  {
   "id": "515",
   "name": "Chase Fisher",
-  "rank": 49,
+  "rank": 50,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -590,7 +602,7 @@
  {
   "id": "1199",
   "name": "Evan Cuyuch",
-  "rank": 50,
+  "rank": 51,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -602,7 +614,7 @@
  {
   "id": "10",
   "name": "Austin  Walker",
-  "rank": 51,
+  "rank": 52,
   "points": 9,
   "bonus": 0,
   "wins": 3,
@@ -614,7 +626,7 @@
  {
   "id": "2321",
   "name": "Matthew McCallum",
-  "rank": 52,
+  "rank": 53,
   "points": 7,
   "bonus": 0,
   "wins": 2,
@@ -624,9 +636,21 @@
   "matches": 6
  },
  {
+  "id": "1993",
+  "name": "Rob Emerson",
+  "rank": 54,
+  "points": 6,
+  "bonus": 0,
+  "wins": 2,
+  "losses": 7,
+  "draws": 0,
+  "weeks": 3,
+  "matches": 9
+ },
+ {
   "id": "97",
   "name": "Michael Lovett",
-  "rank": 53,
+  "rank": 55,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -638,7 +662,7 @@
  {
   "id": "196",
   "name": "Chaz Anderson",
-  "rank": 54,
+  "rank": 56,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -650,7 +674,7 @@
  {
   "id": "358",
   "name": "Shane Magada",
-  "rank": 55,
+  "rank": 57,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -662,7 +686,7 @@
  {
   "id": "2331",
   "name": "Jeff Duncan",
-  "rank": 56,
+  "rank": 58,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -674,7 +698,7 @@
  {
   "id": "249",
   "name": "Kristopher Martel",
-  "rank": 57,
+  "rank": 59,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -686,7 +710,7 @@
  {
   "id": "256",
   "name": "Andrew Puente",
-  "rank": 58,
+  "rank": 60,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -698,19 +722,7 @@
  {
   "id": "372",
   "name": "Elijah  Murphy",
-  "rank": 59,
-  "points": 6,
-  "bonus": 0,
-  "wins": 2,
-  "losses": 1,
-  "draws": 0,
-  "weeks": 1,
-  "matches": 3
- },
- {
-  "id": "422",
-  "name": "Matthew Sentilles",
-  "rank": 60,
+  "rank": 61,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -722,7 +734,7 @@
  {
   "id": "1312",
   "name": "Cassius Whitlock",
-  "rank": 61,
+  "rank": 62,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -734,7 +746,19 @@
  {
   "id": "1900",
   "name": "Rocky Barnhart",
-  "rank": 62,
+  "rank": 63,
+  "points": 6,
+  "bonus": 0,
+  "wins": 2,
+  "losses": 1,
+  "draws": 0,
+  "weeks": 1,
+  "matches": 3
+ },
+ {
+  "id": "2822",
+  "name": "Patrick Healy",
+  "rank": 64,
   "points": 6,
   "bonus": 0,
   "wins": 2,
@@ -746,7 +770,7 @@
  {
   "id": "206",
   "name": "Drew Underwood",
-  "rank": 63,
+  "rank": 65,
   "points": 4,
   "bonus": 0,
   "wins": 1,
@@ -756,9 +780,21 @@
   "matches": 21
  },
  {
+  "id": "2258",
+  "name": "Devin White",
+  "rank": 66,
+  "points": 4,
+  "bonus": 0,
+  "wins": 1,
+  "losses": 4,
+  "draws": 1,
+  "weeks": 2,
+  "matches": 6
+ },
+ {
   "id": "209",
   "name": "Timothy Simon",
-  "rank": 64,
+  "rank": 67,
   "points": 4,
   "bonus": 0,
   "wins": 1,
@@ -768,21 +804,9 @@
   "matches": 3
  },
  {
-  "id": "1993",
-  "name": "Rob Emerson",
-  "rank": 65,
-  "points": 3,
-  "bonus": 0,
-  "wins": 1,
-  "losses": 5,
-  "draws": 0,
-  "weeks": 2,
-  "matches": 6
- },
- {
   "id": "2374",
   "name": "Julio Ruiz",
-  "rank": 66,
+  "rank": 68,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -794,7 +818,7 @@
  {
   "id": "124",
   "name": "Stephen Hendrix",
-  "rank": 67,
+  "rank": 69,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -806,7 +830,7 @@
  {
   "id": "207",
   "name": "travis hall",
-  "rank": 68,
+  "rank": 70,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -818,7 +842,7 @@
  {
   "id": "260",
   "name": "Jonathan Collins",
-  "rank": 69,
+  "rank": 71,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -830,7 +854,7 @@
  {
   "id": "265",
   "name": "Ana Paterson",
-  "rank": 70,
+  "rank": 72,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -842,7 +866,7 @@
  {
   "id": "325",
   "name": "cory suss",
-  "rank": 71,
+  "rank": 73,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -854,7 +878,7 @@
  {
   "id": "463",
   "name": "Anthony Economos",
-  "rank": 72,
+  "rank": 74,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -866,7 +890,7 @@
  {
   "id": "495",
   "name": "Marcus Acklin",
-  "rank": 73,
+  "rank": 75,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -878,7 +902,7 @@
  {
   "id": "853",
   "name": "Aveson Wadsworth",
-  "rank": 74,
+  "rank": 76,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -890,7 +914,7 @@
  {
   "id": "1123",
   "name": "Ian Galloway",
-  "rank": 75,
+  "rank": 77,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -902,7 +926,7 @@
  {
   "id": "1707",
   "name": "Erik  Payne",
-  "rank": 76,
+  "rank": 78,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -914,7 +938,7 @@
  {
   "id": "1777",
   "name": "kyle .",
-  "rank": 77,
+  "rank": 79,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -926,7 +950,7 @@
  {
   "id": "1901",
   "name": "Will Chessor",
-  "rank": 78,
+  "rank": 80,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -938,7 +962,7 @@
  {
   "id": "1966",
   "name": "cory suss",
-  "rank": 79,
+  "rank": 81,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -950,19 +974,7 @@
  {
   "id": "2081",
   "name": "Kyle Lawson",
-  "rank": 80,
-  "points": 3,
-  "bonus": 0,
-  "wins": 1,
-  "losses": 2,
-  "draws": 0,
-  "weeks": 1,
-  "matches": 3
- },
- {
-  "id": "2258",
-  "name": "Devin White",
-  "rank": 81,
+  "rank": 82,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -974,7 +986,7 @@
  {
   "id": "2267",
   "name": "Mike Beringo",
-  "rank": 82,
+  "rank": 83,
   "points": 3,
   "bonus": 0,
   "wins": 1,
@@ -986,7 +998,7 @@
  {
   "id": "214",
   "name": "Jake Gesick",
-  "rank": 83,
+  "rank": 84,
   "points": 1,
   "bonus": 0,
   "wins": 0,
@@ -998,7 +1010,7 @@
  {
   "id": "1863",
   "name": "Kipp Compton",
-  "rank": 84,
+  "rank": 85,
   "points": 1,
   "bonus": 0,
   "wins": 0,
@@ -1010,7 +1022,7 @@
  {
   "id": "218",
   "name": "Paul Harris",
-  "rank": 85,
+  "rank": 86,
   "points": 0,
   "bonus": 0,
   "wins": 0,
@@ -1022,7 +1034,7 @@
  {
   "id": "503",
   "name": "Ryan Adams",
-  "rank": 86,
+  "rank": 87,
   "points": 0,
   "bonus": 0,
   "wins": 0,
@@ -1034,7 +1046,7 @@
  {
   "id": "1126",
   "name": "Thad Searle",
-  "rank": 87,
+  "rank": 88,
   "points": 0,
   "bonus": 0,
   "wins": 0,
@@ -1046,7 +1058,7 @@
  {
   "id": "1905",
   "name": "Augustus Martis",
-  "rank": 88,
+  "rank": 89,
   "points": 0,
   "bonus": 0,
   "wins": 0,
@@ -1058,7 +1070,7 @@
  {
   "id": "1906",
   "name": "matthew bryan",
-  "rank": 89,
+  "rank": 90,
   "points": 0,
   "bonus": 0,
   "wins": 0,
@@ -1070,7 +1082,7 @@
  {
   "id": "2386",
   "name": "Matthew Gillis",
-  "rank": 90,
+  "rank": 91,
   "points": 0,
   "bonus": 0,
   "wins": 0,
